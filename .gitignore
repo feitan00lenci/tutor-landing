@@ -1,0 +1,11 @@
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.local
+*.zip
+.DS_Store
+Thumbs.db
+node_modules/
